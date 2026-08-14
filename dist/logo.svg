@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="apexGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="50%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <!-- Background Shape -->
+  <rect width="100" height="100" rx="24" fill="url(#apexGrad)" opacity="0.1" />
+  <rect x="2" y="2" width="96" height="96" rx="22" stroke="url(#apexGrad)" stroke-width="3" stroke-opacity="0.3" />
+  
+  <!-- Pulse Wave Icon -->
+  <path d="M 18 55 H 34 L 42 22 L 54 80 L 66 40 L 72 55 H 82" 
+        stroke="url(#apexGrad)" 
+        stroke-width="7" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" 
+        filter="url(#glow)" />
+  <circle cx="54" cy="80" r="4" fill="#06b6d4" />
+  <circle cx="42" cy="22" r="4" fill="#2563eb" />
+</svg>
